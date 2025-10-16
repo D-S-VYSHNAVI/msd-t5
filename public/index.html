@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library API</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+        text-align: center;
+        padding: 40px;
+      }
+      h1 {
+        color: #007bff;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+      li {
+        margin: 10px 0;
+      }
+      a {
+        text-decoration: none;
+        color: #28a745;
+        font-weight: bold;
+      }
+      a:hover {
+        color: #155724;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>📚 Welcome to Library API</h1>
+    <p>Use the following endpoints to interact with the API:</p>
+
+    <ul>
+      <li><a href="/books">View All Books</a></li>
+      <li><a href="/users">View All Users</a></li>
+      <li>Fetch a book by ID → <code>/books/:id</code></li>
+      <li>Fetch user history → <code>/users/:id/history</code></li>
+    </ul>
+
+    <p>Try visiting <a href="/books">/books</a> in your browser to test!</p>
+  </body>
+</html>
